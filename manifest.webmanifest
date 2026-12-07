@@ -1,0 +1,9 @@
+{
+  "name": "Estuda Comigo — Aprenda de tudo",
+  "short_name": "Estuda Comigo",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f5f4ef",
+  "theme_color": "#24364B",
+  "description": "Plataforma de estudos com aulas e atividades de várias matérias."
+}

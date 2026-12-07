@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#24364B">
+  <title>Estuda Comigo</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark">✦</span><div><strong>Estuda Comigo</strong><small>um passo de cada vez</small></div></div>
+    <div class="streak"><span>🔥</span><b id="streak">0</b><small>dias</small></div>
+  </header>
+
+  <main>
+    <section id="home" class="screen active">
+      <div class="welcome">
+        <p class="eyebrow">SEU PLANO DE 2027</p>
+        <h1>Olá, estudante!<br><span>Vamos aprender?</span></h1>
+        <p>Aprenda do zero, pratique e acompanhe sua evolução.</p>
+        <div class="stats">
+          <div><strong id="xp">0</strong><small>XP conquistados</small></div>
+          <div><strong id="completed">0</strong><small>aulas concluídas</small></div>
+          <div><strong id="percent">0%</strong><small>do caminho inicial</small></div>
+        </div>
+      </div>
+      <div class="section-heading"><div><p class="eyebrow">CONTINUE DE ONDE PAROU</p><h2>Trilha de aprendizagem</h2></div></div>
+      <div id="lesson-list" class="lesson-list"></div>
+    </section>
+
+    <section id="subjects" class="screen">
+      <p class="eyebrow">EXPLORE</p><h1>Matérias</h1>
+      <p class="muted">Cada matéria terá unidades organizadas do básico ao avançado.</p>
+      <div id="subject-grid" class="subject-grid"></div>
+    </section>
+
+    <section id="subject-lessons" class="screen">
+      <button class="back" id="back-subjects">← Voltar às matérias</button>
+      <p class="eyebrow">SUA TRILHA</p><h1 id="subject-title">Matéria</h1>
+      <p class="muted" id="subject-description"></p>
+      <div class="unit-banner"><strong>Unidade 1 · Fundamentos</strong><small>Comece pelo primeiro passo. As próximas aulas serão desbloqueadas conforme o conteúdo for sendo construído.</small></div>
+      <div id="filtered-lessons" class="lesson-list"></div>
+    </section>
+
+    <section id="lesson" class="screen">
+      <button class="back" id="back-home">← Voltar às aulas</button>
+      <div id="lesson-content"></div>
+    </section>
+
+    <section id="progress" class="screen">
+      <p class="eyebrow">SEU CAMINHO</p><h1>Meu progresso</h1>
+      <div class="progress-card"><div class="progress-ring" id="progress-ring"><span id="ring-number">0%</span></div><div><h2>Você está construindo sua base.</h2><p class="muted">O importante é continuar aprendendo, não fazer tudo de uma vez.</p></div></div>
+      <h2>Conquistas</h2><div id="achievements" class="achievement-list"></div>
+      <h2>Matérias estudadas</h2><div id="subject-progress"></div>
+      <button class="reset" id="reset-progress">Reiniciar meu progresso neste aparelho</button>
+    </section>
+  </main>
+
+  <nav class="bottom-nav">
+    <button data-screen="home" class="nav-item active"><span>⌂</span>Início</button>
+    <button data-screen="subjects" class="nav-item"><span>▦</span>Matérias</button>
+    <button data-screen="progress" class="nav-item"><span>◷</span>Progresso</button>
+  </nav>
+  <script src="app.js"></script>
+</body>
+</html>
